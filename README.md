@@ -23,6 +23,7 @@ I don't come from a programming background. I use AI to design, build, and ship 
 
 | Project | Main features |
 |---|---|
+| **AmigoQuizBot** 🔒 Private | Manifest V3 Edge extension that automates learning modules, quizzes & assessments on the Amigo LMS using local Ollama or Gemini. Strict answer verification, grade-aware retries, sliding-window tab runner. |
 | **Portfolio OS** 🔒 Private | Win7-style interactive portfolio OS with admin dashboard + Gemini AI integration. |
 | **WinSysMonitor V2** 🔒 Private (binary releases) | LAN monitoring V2 — protected-window capture, custom service name, temp album, V2 update gate, live notifications. Server + dashboard + Android 2.0. |
 | **WindowRemoteToolkit V2** 🔒 Private (binary releases) | Remote monitoring & control V2 — protected-window screenshots, temp album, update gate, live notifications. Server + dashboard. |
