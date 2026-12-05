@@ -10,6 +10,8 @@ I don't come from a programming background. I use AI to design, build, and ship 
 
 | Project | What it does | Built with (via AI) |
 |---|---|---|
+| [UpdateMyNaukariProfile](https://github.com/4sudosu/UpdateMyNaukariProfile) | Auto-update Naukri resume headlines + resumes for multiple profiles — dashboard, free WhatsApp alerts, 10 themes. | JavaScript · HTML · Shell |
+| [JioSTB-JMSD200A-Unlock](https://github.com/4sudosu/JioSTB-JMSD200A-Unlock) | Unlock the Jio STB (JMSD200A): enable ADB / disable FOTA via TR-069 spoofing — PC-hotspot & router methods. | Shell · Java · Python · PowerShell |
 | [WinSysMonitor](https://github.com/4sudosu/WinSysMonitor) | Monitor & manage Windows PCs from phone/browser over LAN — no cloud, no subscription. Agent + server dashboard + Android app. | C# .NET 8 · Node.js · Kotlin |
 | [windows-remote-toolkit](https://github.com/4sudosu/windows-remote-toolkit) | Remote Windows monitoring & control: live screen, shell, processes, files, camera/mic — from Android. Deploys to Render free tier. | Kotlin · Node.js · WebSockets |
 
@@ -36,8 +38,11 @@ I don't come from a programming background. I use AI to design, build, and ship 
 ![C#](https://img.shields.io/badge/-C%23-239120?style=flat&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/-.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![Shell](https://img.shields.io/badge/-Shell-4EAA25?style=flat&logo=gnubash&logoColor=white)
 ![Android](https://img.shields.io/badge/-Android-3DDC84?style=flat&logo=android&logoColor=white)
 ![Gemini AI](https://img.shields.io/badge/-Gemini_AI-4285F4?style=flat&logo=google&logoColor=white)
+![Ollama](https://img.shields.io/badge/-Ollama_Local_AI-000000?style=flat&logo=ollama&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
 
 *I direct and review everything — AI helps me write the code.*
@@ -47,7 +52,9 @@ I don't come from a programming background. I use AI to design, build, and ship 
 ### 🌱 Currently
 
 - 🤖 Vibe-coding new versions of my Windows tools with AI
-- 🔭 Focus: Making them stable, secure, and easy to deploy
+- 🌐 Building automation tools and browser extensions (Manifest V3)
+- 🧠 Running local models with Ollama for private, offline AI workflows
+- 🔭 Focus: Making everything stable, secure, and easy to deploy
 - 📚 Learning: How software actually works — networking, Windows services, mobile apps
 - 💡 Open to: Feedback, ideas, and collabs with other builders
 
